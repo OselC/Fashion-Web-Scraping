@@ -1,0 +1,12 @@
+# Menjalankan skrip
+python main.py --start-page 1 --end-page 50 --output products.csv
+
+# Menjalankan unit test pada folder tests
+python -m pytest tests
+
+# Menjalankan test coverage pada folder tests
+coverage run -m pytest tests
+coverage report -m
+
+# Url Google Sheets:
+N/A (menggunakan penyimpanan CSV)
